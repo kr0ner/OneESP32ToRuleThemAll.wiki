@@ -14,7 +14,7 @@ Each sensor is clamped to the individual return line using 3D printed holders.
 🔗 3D printable clamps: [https://www.printables.com/model/1117829-hose-clip-for-6mm-ds18b20-probe/files](https://www.printables.com/model/1117829-hose-clip-for-6mm-ds18b20-probe/files)
 
 **Example setup photo:**  
-<img width="1721" height="1287" alt="image" src="https://github.com/user-attachments/assets/230638f8-fe4b-4afb-935e-17cd57b6bad4" />
+<img alt="image" src="https://github.com/user-attachments/assets/230638f8-fe4b-4afb-935e-17cd57b6bad4" />
 
 ---
 
